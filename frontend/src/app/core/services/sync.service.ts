@@ -1,6 +1,5 @@
 import { Injectable } from '@angular/core';
-import { Network } from '@capacitor/network';
-import { Preferences } from '@capacitor/preferences';
+
 import { OfflineStorageService } from './offline-storage.service';
 import { CryptoService } from './crypto.service';
 import { EncryptedRecordPayload } from '../models/medical-record.model';
@@ -17,7 +16,7 @@ export interface SyncStatus {
   providedIn: 'root',
 })
 export class SyncService {
-  private apiUrl = 'https://api.vaultmed.security/api/v1'; // Or local NestJS port
+  private apiUrl = 'https://api.example.com/api/v1';
   private isOnline = true;
   private isSyncing = false;
   private lastSyncTime: string | null = null;

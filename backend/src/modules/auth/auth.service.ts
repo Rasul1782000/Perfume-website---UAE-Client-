@@ -38,8 +38,8 @@ export class AuthService {
       keyDerivationSalt: dto.keyDerivationSalt,
       pbkdf2Rounds: dto.pbkdf2Rounds || 600000,
       masterKeyFingerprint: dto.masterKeyFingerprint || '',
-      encryptedKeyBackup: dto.encryptedKeyBackup || null,
-    });
+      encryptedKeyBackup: dto.encryptedKeyBackup,
+    }) as User;
 
     const savedUser = await this.userRepo.save(user);
 

@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { App } from '@capacitor/app';
+
 import { CryptoService } from './crypto.service';
 
 @Injectable({

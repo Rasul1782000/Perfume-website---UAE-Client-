@@ -1,6 +1,5 @@
 import { Injectable } from '@angular/core';
-import { Capacitor } from '@capacitor/core';
-import { CapacitorSQLite, SQLiteConnection, SQLiteDBConnection } from '@capacitor-community/sqlite';
+
 import { LocalMedicalRecord, EncryptedRecordPayload } from '../models/medical-record.model';
 
 @Injectable({
@@ -10,7 +9,7 @@ export class OfflineStorageService {
   private sqlite: SQLiteConnection | null = null;
   private db: SQLiteDBConnection | null = null;
   private isNative: boolean = false;
-  private readonly DB_NAME = 'vaultmed_offline_store';
+  private readonly DB_NAME = 'perfume_offline_store';
 
   // Fallback IndexedDB database for web/preview
   private idb: IDBDatabase | null = null;

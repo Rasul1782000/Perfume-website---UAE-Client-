@@ -158,7 +158,7 @@ The synchronization protocol is designed for intermittent cellular connectivity 
 1. Ensure PostgreSQL 16 is running locally.
 2. Install dependencies:
    ```bash
-   npm install
+   npm ci
    ```
 3. Configure environment variables in `.env`:
    ```env
@@ -185,7 +185,7 @@ The synchronization protocol is designed for intermittent cellular connectivity 
 1. Navigate to `/frontend`:
    ```bash
    cd frontend
-   npm install
+   npm ci
    ```
 2. Launch the Angular dev server:
    ```bash

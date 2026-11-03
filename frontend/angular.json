@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "vaultmed-mobile": {
+    "Perfume-website-Styla": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -13,7 +13,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/vaultmed-mobile",
+            "outputPath": "dist/Perfume-website-Styla",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": ["zone.js"],
@@ -24,8 +24,8 @@
                 "input": "public"
               }
             ],
-            "styles": ["src/styles.css"],
-            "scripts": []
+            "styles": ["src/index.css"],
+            "scripts": ["tailwindcss"]
           },
           "configurations": {
             "production": {
@@ -47,13 +47,13 @@
           "defaultConfiguration": "production"
         },
         "serve": {
-          "builder": "@angular-devkit/build-angular:dev-server",
+          "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "vaultmed-mobile:build:production"
+              "buildTarget": "Perfume-website-Styla:build:production"
             },
             "development": {
-              "buildTarget": "vaultmed-mobile:build:development"
+              "buildTarget": "Perfume-website-Styla:build:development"
             }
           },
           "defaultConfiguration": "development"

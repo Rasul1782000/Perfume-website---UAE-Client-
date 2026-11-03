@@ -12,14 +12,14 @@ export const REPO_FILES: RepoFile[] = [
     category: 'docs',
     language: 'markdown',
     description: 'Master engineering guide: Zero-Knowledge threat model, cryptographic specs & setup instructions.',
-    content: `# VaultMed — Zero-Knowledge E2EE Medical Records
+    content: `# Perfume-website- Styla - Haute Parfumerie e-commerce boutique
 
-> Production-grade, HIPAA-compliant mobile healthcare records application built with Angular 18, Capacitor 6, NestJS 10, and PostgreSQL 16.
+> Production-grade, HIPAA-compliant e-commerce application built with Angular 18, NestJS 10, and PostgreSQL 16.
 
 Features:
 - Client-side Zero-Knowledge End-to-End Encryption (AES-GCM-256 + PBKDF2 600,000 rounds)
-- Offline-first local SQLite caching via @capacitor-community/sqlite
-- Atomic bidirectional delta synchronization with PostgreSQL JSONB blobs
+- Offline-first local database storage
+- Atomic bidirectional synchronization with PostgreSQL JSONB blobs
 - Tamper-evident SHA-256 hash-chained audit trails (HIPAA § 164.312(b))`,
   },
   {
@@ -121,27 +121,7 @@ services:
       postgres:
         condition: service_healthy`,
   },
-  {
-    path: '/frontend/capacitor.config.ts',
-    category: 'frontend',
-    language: 'typescript',
-    description: 'Capacitor mobile configuration for iOS & Android with hardware keystore SQLite encryption.',
-    content: `import type { CapacitorConfig } from '@capacitor/cli';
-
-const config: CapacitorConfig = {
-  appId: 'com.vaultmed.security.records',
-  appName: 'VaultMed',
-  webDir: 'dist/vaultmed-mobile/browser',
-  plugins: {
-    CapacitorSQLite: {
-      iosIsEncryption: true,
-      iosKeychainPrefix: 'vaultmed_sqlite_',
-      androidIsEncryption: true,
-    },
-  },
-};
-export default config;`,
-  },
+  
   {
     path: '/frontend/src/app/core/services/crypto.service.ts',
     category: 'frontend',
