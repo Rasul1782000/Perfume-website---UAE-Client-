@@ -1,0 +1,10 @@
+angular.json
+capacitor.config.ts
+package.json
+src/app/core/models/medical-record.model.ts
+src/app/core/services/biometric-auth.service.ts
+src/app/core/services/crypto.service.ts
+src/app/core/services/medical-records.service.ts
+src/app/core/services/offline-storage.service.ts
+src/app/core/services/sync.service.ts
+tsconfig.json

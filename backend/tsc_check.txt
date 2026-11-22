@@ -1,0 +1,23 @@
+src/main.ts(2,10): error TS2305: Module '"@nestjs/common"' has no exported member 'ValidationPipe'.
+src/modules/auth/auth.controller.ts(3,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Post'.
+src/modules/auth/auth.controller.ts(4,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Body'.
+src/modules/auth/auth.controller.ts(5,3): error TS2305: Module '"@nestjs/common"' has no exported member 'UseGuards'.
+src/modules/auth/auth.controller.ts(6,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Req'.
+src/modules/auth/auth.controller.ts(7,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Ip'.
+src/modules/auth/auth.controller.ts(8,3): error TS2724: '"@nestjs/common"' has no exported member named 'Headers'. Did you mean 'Header'?
+src/modules/auth/auth.controller.ts(9,3): error TS2724: '"@nestjs/common"' has no exported member named 'Patch'. Did you mean 'Catch'?
+src/modules/auth/auth.service.ts(1,22): error TS2305: Module '"@nestjs/common"' has no exported member 'UnauthorizedException'.
+src/modules/auth/jwt.strategy.ts(1,22): error TS2305: Module '"@nestjs/common"' has no exported member 'UnauthorizedException'.
+src/modules/records/records.controller.ts(3,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Get'.
+src/modules/records/records.controller.ts(4,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Delete'.
+src/modules/records/records.controller.ts(5,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Param'.
+src/modules/records/records.controller.ts(6,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Query'.
+src/modules/records/records.controller.ts(7,3): error TS2305: Module '"@nestjs/common"' has no exported member 'UseGuards'.
+src/modules/records/records.controller.ts(8,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Req'.
+src/modules/records/records.service.ts(1,22): error TS2305: Module '"@nestjs/common"' has no exported member 'NotFoundException'.
+src/modules/sync/sync.controller.ts(3,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Post'.
+src/modules/sync/sync.controller.ts(4,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Body'.
+src/modules/sync/sync.controller.ts(5,3): error TS2305: Module '"@nestjs/common"' has no exported member 'UseGuards'.
+src/modules/sync/sync.controller.ts(6,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Req'.
+src/modules/sync/sync.controller.ts(7,3): error TS2305: Module '"@nestjs/common"' has no exported member 'Ip'.
+src/modules/sync/sync.controller.ts(8,3): error TS2724: '"@nestjs/common"' has no exported member named 'Headers'. Did you mean 'Header'?
