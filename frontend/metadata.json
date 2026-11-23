@@ -1,0 +1,6 @@
+{
+  "name": "Perfume-website- Styla",
+  "description": "Artisanal Haute Parfumerie and Royal Arabian Oud Extraits de Parfum e-commerce boutique styled after Amazon and Sephora.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -3,30 +3,16 @@
 # Dependencies
 node_modules/
 
-# Build outputs
-dist/
-build/
-.next/
-out/
-
-# Logs
+# Logs and generated output
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+*_OUTPUT.txt
+tsc_*.txt
+gitfiles.txt
 
-# Environment
-.env
-.env.*
-!.env.example
+# Build output
+dist/
+coverage/
 
-# IDE / OS
+# OS files
 .DS_Store
 Thumbs.db
-
-# Test / tooling output
-coverage/
-tsc_check.txt
-tsc_output.txt
-NEST_OUTPUT.txt
-gitfiles.txt
