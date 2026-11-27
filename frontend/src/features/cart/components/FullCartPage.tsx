@@ -15,7 +15,7 @@ import {
   Tag,
 } from 'lucide-react';
 import { CartItem } from './SlideOutCart';
-import { DISCOVERY_SAMPLES, PERFUMES_LIST, PerfumeItem } from '../data/perfumes';
+import { DISCOVERY_SAMPLES, PERFUMES_LIST, PerfumeItem } from '../../../shared/data/perfumes';
 
 interface FullCartPageProps {
   items: CartItem[];

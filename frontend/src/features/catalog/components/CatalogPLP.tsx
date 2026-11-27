@@ -14,8 +14,8 @@ import {
   X,
   Leaf,
 } from 'lucide-react';
-import { PerfumeItem, ScentFamily, ScentOrigin } from '../data/perfumes';
-import { ScrollingPrivilegesMarquee } from './ScrollingPrivilegesMarquee';
+import { PerfumeItem, ScentFamily, ScentOrigin } from '../../../shared/data/perfumes';
+import { ScrollingPrivilegesMarquee } from '../../home/components/ScrollingPrivilegesMarquee';
 
 interface CatalogPLPProps {
   perfumes: PerfumeItem[];

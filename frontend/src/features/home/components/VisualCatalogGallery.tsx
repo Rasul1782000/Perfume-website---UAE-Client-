@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Eye, ArrowRight, Sparkles, X, ChevronRight, Droplet } from 'lucide-react';
-import { PERFUMES_LIST, PerfumeItem } from '../data/perfumes';
+import { PERFUMES_LIST, PerfumeItem } from '../../../shared/data/perfumes';
 
 interface VisualCatalogGalleryProps {
   onSelectPerfume: (perfume: PerfumeItem) => void;

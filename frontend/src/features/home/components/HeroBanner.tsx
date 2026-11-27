@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowRight, Sparkles, ShieldCheck, ChevronLeft, ChevronRight, Droplet, Star } from 'lucide-react';
-import { PerfumeItem } from '../data/perfumes';
+import { PerfumeItem } from '../../../shared/data/perfumes';
 
 interface HeroBannerProps {
   onExploreCollection: () => void;

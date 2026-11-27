@@ -18,7 +18,7 @@ import {
   Gift,
   Leaf,
 } from 'lucide-react';
-import { PerfumeItem, BundleItem } from '../data/perfumes';
+import { PerfumeItem, BundleItem } from '../../../shared/data/perfumes';
 
 interface ProductDetailPageProps {
   perfume: PerfumeItem;

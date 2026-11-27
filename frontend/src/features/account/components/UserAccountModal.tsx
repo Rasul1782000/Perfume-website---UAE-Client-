@@ -15,7 +15,7 @@ import {
   ArrowRight,
 } from 'lucide-react';
 import { CompletedOrder } from './CheckoutFlow';
-import { PERFUMES_LIST, PerfumeItem } from '../data/perfumes';
+import { PERFUMES_LIST, PerfumeItem } from '../../../shared/data/perfumes';
 
 interface UserAccountModalProps {
   isOpen: boolean;

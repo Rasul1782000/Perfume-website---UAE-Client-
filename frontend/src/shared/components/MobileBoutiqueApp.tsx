@@ -17,7 +17,7 @@ import {
 } from 'lucide-react';
 import { PERFUMES_LIST, PerfumeItem, ScentFamily } from '../data/perfumes';
 import { CartItem } from './CartDrawer';
-import { ScentFinderQuiz } from './ScentFinderQuiz';
+import { ScentFinderQuiz } from '../../features/quiz/components/ScentFinderQuiz';
 import { calculateScentMatchScore, QuizProfile, ScentMatchScore } from '../utils/scentMatch';
 
 interface MobileBoutiqueAppProps {

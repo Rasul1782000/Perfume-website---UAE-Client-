@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ShieldCheck, Lock, Unlock, Key, Terminal, AlertCircle, RefreshCw, CheckCircle2, Copy, Sparkles } from 'lucide-react';
-import { cryptoEngine } from '../services/cryptoEngine';
+import { cryptoEngine } from '../utils/cryptoEngine';
 
 export const CryptoStudio: React.FC = () => {
   const [passphrase, setPassphrase] = useState('PatientMedicalVault2026!');

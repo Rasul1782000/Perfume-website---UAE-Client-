@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Sparkles, ArrowRight, RotateCcw, Check, ShoppingBag, Eye } from 'lucide-react';
-import { PERFUMES_LIST, PerfumeItem } from '../data/perfumes';
-import { QuizProfile } from '../utils/scentMatch';
+import { PERFUMES_LIST, PerfumeItem } from '../../../shared/data/perfumes';
+import { QuizProfile } from '../../../shared/utils/scentMatch';
 
 interface ScentFinderQuizProps {
   onSelectPerfume: (perfume: PerfumeItem) => void;

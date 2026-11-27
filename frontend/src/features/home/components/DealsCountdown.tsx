@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Flame, Clock, ShoppingBag, Eye, Heart, Sparkles, Check, Leaf } from 'lucide-react';
-import { PerfumeItem } from '../data/perfumes';
+import { PerfumeItem } from '../../../shared/data/perfumes';
 
 interface DealsCountdownProps {
   deals: PerfumeItem[];

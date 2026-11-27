@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { X, Sparkles, ShoppingBag, Eye, Star, Check, Leaf } from 'lucide-react';
-import { PerfumeItem } from '../data/perfumes';
+import { PerfumeItem } from '../../../shared/data/perfumes';
 
 interface QuickViewModalProps {
   perfume: PerfumeItem | null;

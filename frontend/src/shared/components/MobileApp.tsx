@@ -29,7 +29,7 @@ import {
 } from 'lucide-react';
 import { MedicalRecordItem, MedicalRecordType, AuditLogItem } from '../types/medical';
 import { INITIAL_RECORDS } from '../data/initialRecords';
-import { cryptoEngine } from '../services/cryptoEngine';
+import { cryptoEngine } from '../utils/cryptoEngine';
 
 interface MobileAppProps {
   onInspectRecordCipher?: (rec: MedicalRecordItem) => void;

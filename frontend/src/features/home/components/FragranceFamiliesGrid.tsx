@@ -1,6 +1,6 @@
 import React from 'react';
 import { Sparkles, ArrowRight } from 'lucide-react';
-import { ScentFamily, ScentOrigin } from '../data/perfumes';
+import { ScentFamily, ScentOrigin } from '../../../shared/data/perfumes';
 
 interface FragranceFamiliesGridProps {
   onSelectFilter: (filter: { origin?: ScentOrigin; family?: ScentFamily }) => void;

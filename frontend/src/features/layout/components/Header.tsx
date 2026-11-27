@@ -14,7 +14,7 @@ import {
   X,
   Smartphone,
 } from 'lucide-react';
-import { PERFUMES_LIST, PerfumeItem, ScentFamily, ScentOrigin } from '../data/perfumes';
+import { PERFUMES_LIST, PerfumeItem, ScentFamily, ScentOrigin } from '../../../shared/data/perfumes';
 
 interface HeaderProps {
   cartCount: number;

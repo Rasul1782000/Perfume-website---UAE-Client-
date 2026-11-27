@@ -1,6 +1,6 @@
 import React from 'react';
 import { X, Heart, ShoppingBag, Trash2, ArrowRight } from 'lucide-react';
-import { PERFUMES_LIST, PerfumeItem } from '../data/perfumes';
+import { PERFUMES_LIST, PerfumeItem } from '../../../shared/data/perfumes';
 
 interface WishlistDrawerProps {
   isOpen: boolean;
