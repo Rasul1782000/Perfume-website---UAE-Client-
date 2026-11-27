@@ -51,7 +51,7 @@ async function bootstrap() {
   app.setGlobalPrefix('api/v1');
 
   const port = process.env.PORT || 4000;
-  await app.listen(port);
+  await app.listen(port, '0.0.0.0');
   logger.log(`VaultMed E2EE Sync API running on port ${port} (v1)`);
 }
 

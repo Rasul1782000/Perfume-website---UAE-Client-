@@ -1,0 +1,54 @@
+# Render Blueprint - deploy backend (NestJS) + frontend (Vite/React) + Postgres
+# https://render.com/docs/blueprint-spec
+databases:
+  - name: perfume-db
+    plan: free
+    databaseName: perfume_website_styla_db
+    user: perfume_website_styla_admin
+
+services:
+  - type: web
+    name: perfume-backend
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DB_HOST
+        fromDatabase:
+          name: perfume-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: perfume-db
+          property: port
+      - key: DB_USER
+        fromDatabase:
+          name: perfume-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: perfume-db
+          property: password
+      - key: DB_NAME
+        fromDatabase:
+          name: perfume-db
+          property: database
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRATION
+        value: 86400s
+      - key: CORS_ORIGIN
+        sync: false # Set to your frontend Render URL, e.g. https://perfume-frontend.onrender.com
+
+  - type: web
+    name: perfume-frontend
+    runtime: docker
+    plan: free
+    dockerfilePath: ./frontend/Dockerfile
+    dockerContext: ./frontend
+    envVars:
+      - key: VITE_API_URL
+        sync: false # Set to your backend Render URL, e.g. https://perfume-backend.onrender.com/api/v1

@@ -70,23 +70,23 @@ export class EncryptedRecord {
   /**
    * Client-side creation timestamp when record was generated (even if offline).
    */
-  @Column({ type: 'timestamp with time zone' })
+  @Column({ type: 'datetime' })
   clientCreatedAt: Date;
 
   /**
    * Client-side last modification timestamp.
    */
-  @Column({ type: 'timestamp with time zone' })
+  @Column({ type: 'datetime' })
   clientUpdatedAt: Date;
 
   /**
    * Server timestamp assigned atomically on commit for incremental delta syncing.
    */
-  @UpdateDateColumn({ type: 'timestamp with time zone' })
+  @UpdateDateColumn({ type: 'datetime' })
   @Index()
   serverUpdatedAt: Date;
 
-  @CreateDateColumn({ type: 'timestamp with time zone' })
+  @CreateDateColumn({ type: 'datetime' })
   serverCreatedAt: Date;
 
   /**

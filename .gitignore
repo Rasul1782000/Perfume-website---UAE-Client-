@@ -12,6 +12,7 @@ gitfiles.txt
 # Build output
 dist/
 coverage/
+*.tsbuildinfo
 
 # OS files
 .DS_Store

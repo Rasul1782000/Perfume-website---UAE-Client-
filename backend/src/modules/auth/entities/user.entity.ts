@@ -56,9 +56,9 @@ export class User {
   @OneToMany(() => EncryptedRecord, (record) => record.user)
   records: EncryptedRecord[];
 
-  @CreateDateColumn({ type: 'timestamp with time zone' })
+  @CreateDateColumn({ type: 'datetime' })
   createdAt: Date;
 
-  @UpdateDateColumn({ type: 'timestamp with time zone' })
+  @UpdateDateColumn({ type: 'datetime' })
   updatedAt: Date;
 }

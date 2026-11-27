@@ -27,14 +27,14 @@ export class AuditLog {
   @Column({ type: 'varchar', length: 255, nullable: true })
   userAgent: string;
 
-  @Column({ type: 'jsonb', nullable: true })
+  @Column({ type: 'json', nullable: true })
   metadata: Record<string, any>;
 
   /**
    * SHA-256 hash of the previous log entry, forming a tamper-evident blockchain-style hash chain
    * to comply with medical record audit trail non-repudiation standards.
    */
-  @Column({ type: 'varchar', length: 64, nullable: true })
+  @Column({ type: 'varchar', length: 128, nullable: true })
   previousEntryHash: string;
 
   /**
@@ -43,6 +43,6 @@ export class AuditLog {
   @Column({ type: 'varchar', length: 64 })
   entryHash: string;
 
-  @CreateDateColumn({ type: 'timestamp with time zone' })
+  @CreateDateColumn({ type: 'datetime' })
   createdAt: Date;
 }
